@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+*.out
+*.exe
+a.out
+*.obj
+
+# OS/editor junk
+.vscode/
+.DS_Store
+*.swp
